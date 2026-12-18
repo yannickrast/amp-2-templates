@@ -104,7 +104,7 @@
     "UpdateStageName": "Download server.cfg",
     "UpdateSourcePlatform": "All",
     "UpdateSource": "FetchURL",
-    "UpdateSourceData": "https://raw.githubusercontent.com/yannickrast/amp-templates/refs/heads/star-wars-movie-battles-2/star-wars-movie-battles-2server.cfg",
+    "UpdateSourceData": "https://raw.githubusercontent.com/yannickrast/amp-templates/refs/heads/star-wars-movie-battles-2/star-wars-movie-battles-2_server.cfg",
     "UpdateSourceArgs": "server.cfg",
     "UpdateSourceTarget": "{{$FullBaseDir}}MBII",
     "OverwriteExistingFiles": false,
